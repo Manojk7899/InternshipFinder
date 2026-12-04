@@ -1,29 +1,7 @@
 {
- "updated": "2026-12-02T23:03:14.970983+00:00",
+ "updated": "2026-12-04T02:19:06.868912+00:00",
  "count": 6,
  "jobs": [
-  {
-   "id": "gh-affirm-8221921003",
-   "company": "affirm",
-   "title": "Software Engineer I, Fullstack (Disputes Platform)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-   "posted": "2026-12-01",
-   "score": 78,
-   "fresher": true,
-   "internship": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "react",
-    "fullstack",
-    "api",
-    "rust"
-   ],
-   "firstSeen": "2026-12-02",
-   "isNew": true
-  },
   {
    "id": "lv-hevodata-993a3ed3-3014-432f-b0f4-28d300d58d9a",
    "company": "hevodata",
@@ -103,6 +81,28 @@
     "fullstack"
    ],
    "firstSeen": "2026-11-16",
+   "isNew": false
+  },
+  {
+   "id": "gh-affirm-8221921003",
+   "company": "affirm",
+   "title": "Software Engineer I, Fullstack (Disputes Platform)",
+   "location": "Remote US",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+   "posted": "2026-12-01",
+   "score": 78,
+   "fresher": true,
+   "internship": true,
+   "years": 0,
+   "bangalore": false,
+   "skills": [
+    "python",
+    "react",
+    "fullstack",
+    "api",
+    "rust"
+   ],
+   "firstSeen": "2026-12-02",
    "isNew": false
   },
   {
