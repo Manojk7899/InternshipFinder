@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T10:13:40.842230+00:00",
- "count": 6,
+ "updated": "2026-12-08T12:06:00.228770+00:00",
+ "count": 5,
  "jobs": [
   {
    "id": "lv-hevodata-993a3ed3-3014-432f-b0f4-28d300d58d9a",
@@ -40,24 +40,6 @@
     "javascript",
     "sql",
     "api"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-hackerrank-8229735",
-   "company": "hackerrank",
-   "title": "Software Development Engineer Intern",
-   "location": "Onsite in Bangalore",
-   "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-   "posted": "2026-10-15",
-   "score": 106,
-   "fresher": true,
-   "internship": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "rust"
    ],
    "firstSeen": "2026-11-16",
    "isNew": false
