@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T13:14:51.392701+00:00",
- "count": 5,
+ "updated": "2026-12-10T15:42:51.637746+00:00",
+ "count": 4,
  "jobs": [
   {
    "id": "lv-hevodata-993a3ed3-3014-432f-b0f4-28d300d58d9a",
@@ -40,27 +40,6 @@
     "javascript",
     "sql",
     "api"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-8017340003",
-   "company": "affirm",
-   "title": "Software Engineer I, Fullstack (Search)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8017340003",
-   "posted": "2026-12-01",
-   "score": 79,
-   "fresher": true,
-   "internship": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "javascript",
-    "typescript",
-    "fullstack"
    ],
    "firstSeen": "2026-11-16",
    "isNew": false
