@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T15:42:51.637746+00:00",
- "count": 4,
+ "updated": "2026-12-11T16:52:02.806729+00:00",
+ "count": 2,
  "jobs": [
   {
    "id": "lv-hevodata-993a3ed3-3014-432f-b0f4-28d300d58d9a",
@@ -42,47 +42,6 @@
     "api"
    ],
    "firstSeen": "2026-11-16",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-8221921003",
-   "company": "affirm",
-   "title": "Software Engineer I, Fullstack (Disputes Platform)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
-   "posted": "2026-12-01",
-   "score": 78,
-   "fresher": true,
-   "internship": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "react",
-    "fullstack",
-    "api",
-    "rust"
-   ],
-   "firstSeen": "2026-12-02",
-   "isNew": false
-  },
-  {
-   "id": "gh-affirm-8201469003",
-   "company": "affirm",
-   "title": "Software Engineer I, Backend (Streaming Infra)",
-   "location": "Remote US",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
-   "posted": "2026-12-01",
-   "score": 60,
-   "fresher": true,
-   "internship": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "sql"
-   ],
-   "firstSeen": "2026-11-21",
    "isNew": false
   }
  ]
