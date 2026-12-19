@@ -1,28 +1,7 @@
 {
- "updated": "2026-12-18T06:56:49.061799+00:00",
- "count": 2,
+ "updated": "2026-12-19T06:42:38.856640+00:00",
+ "count": 1,
  "jobs": [
-  {
-   "id": "lv-hevodata-993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "company": "hevodata",
-   "title": "Associate Software Development Engineer (SDE) Intern",
-   "location": "Bangalore, India",
-   "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "posted": "2026-09-21",
-   "score": 154,
-   "fresher": true,
-   "internship": true,
-   "years": 0,
-   "bangalore": true,
-   "skills": [
-    "python",
-    "typescript",
-    "rest api",
-    "api"
-   ],
-   "firstSeen": "2026-11-16",
-   "isNew": false
-  },
   {
    "id": "lv-fampay-bbbbbfd2-1855-4991-82d5-84ef57607c24",
    "company": "fampay",
