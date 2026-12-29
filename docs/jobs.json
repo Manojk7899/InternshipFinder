@@ -1,31 +1,5 @@
 {
- "updated": "2026-12-28T08:34:35.731369+00:00",
- "count": 1,
- "jobs": [
-  {
-   "id": "lv-mindtickle-6a259094-d468-4a1c-8102-f62dba03adfb",
-   "company": "mindtickle",
-   "title": "Software Development Engineer -Intern",
-   "location": "Pune, Maharashtra",
-   "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
-   "posted": "2026-12-20",
-   "score": 116,
-   "fresher": true,
-   "internship": true,
-   "years": 0,
-   "bangalore": false,
-   "skills": [
-    "python",
-    "node",
-    "node.js",
-    "git",
-    "github",
-    "sql",
-    "api",
-    "rust"
-   ],
-   "firstSeen": "2026-12-28",
-   "isNew": true
-  }
- ]
+ "updated": "2026-12-29T08:40:02.432707+00:00",
+ "count": 0,
+ "jobs": []
 }
